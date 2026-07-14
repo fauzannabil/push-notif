@@ -1,0 +1,15 @@
+# Laravel
+backend/vendor/
+backend/.env
+backend/storage/app/firebase/
+
+# Android
+android/.gradle/
+android/app/build/
+android/build/
+android/.idea/
+android/local.properties
+android/app/google-services.json
+
+# OS
+.DS_Store
